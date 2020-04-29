@@ -6,5 +6,5 @@ Narendra Modi, in whole [Narendra Modi](https://www.wesupportnarendramodi.com/na
 
 Modi was born in a small town in northern Gujarat, and he completed an M.A. degree in political science from Gujarat University in Ahmedabad. He entered the pro-Hindu Rashtriya Swayamsevak Sangh (RSS) organization in the early 1970s and set up a unit of the RSS’s students’ wing, the Akhil Bharatiya Vidyarthi Parishad, in his field. Modi grew steadily in the RSS ministry, and his connection with the RSS organization significantly assisted his following political occupation.
 
-For More Details Follow- https://www.wesupportnarendramodi.com/narendra-modi-biograbhy/
+For More Details Follow- https://www.wesupportnarendramodi.com/narendra-modi-biography/
 
