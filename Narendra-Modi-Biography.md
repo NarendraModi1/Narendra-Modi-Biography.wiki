@@ -1,5 +1,5 @@
 About Narendra Modi# 
-Narendra Modi, in whole [Narendra Modi](https://www.wesupportnarendramodi.com/narendra-modi-biograbhy/), (born September 17, 1950, Vadnagar, India), is an Indian politician and government official who ascended to fit as a senior leader of the Bharatiya Janata Party (BJP). In 2014 he started his party to victory in elections to the Lok Sabha (lower chamber of the Indian parliament), after which he was declared as prime minister of India. Before that, he had worked (2001–14) as chief minister (head of government) of Gujarat state in western India.
+Narendra Modi, in whole [Narendra Modi](https://www.wesupportnarendramodi.com/narendra-modi-biography/), (born September 17, 1950, Vadnagar, India), is an Indian politician and government official who ascended to fit as a senior leader of the Bharatiya Janata Party (BJP). In 2014 he started his party to victory in elections to the Lok Sabha (lower chamber of the Indian parliament), after which he was declared as prime minister of India. Before that, he had worked (2001–14) as chief minister (head of government) of Gujarat state in western India.
 
 
 ## Modi's Early Life And Political Career
